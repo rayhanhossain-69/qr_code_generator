@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>প্রো QR জেনারেটর</title>
+    <!-- CSS ফাইল লিঙ্ক -->
+    <link rel="stylesheet" href="qr.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>QR কোড জেনারেটর</h2>
+        <p>লিঙ্ক বা টেক্সট থেকে QR কোড তৈরি করুন</p>
+        
+        <input type="text" placeholder="যেমন: https://google.com" id="qrText">
+        
+        <div class="options">
+            <div class="opt-group">
+                <label>QR কালার</label>
+                <input type="color" id="qrColor" value="#000000">
+            </div>
+            <div class="opt-group">
+                <label>ব্যাকগ্রাউন্ড</label>
+                <input type="color" id="bgColor" value="#ffffff">
+            </div>
+        </div>
+
+        <div id="imgBox">
+            <img src="" id="qrImage" alt="QR Code">
+        </div>
+
+        <button class="gen-btn" onclick="generateQR()">QR কোড তৈরি করুন</button>
+        
+        <a href="#" id="downloadBtn">
+            <svg viewBox="0 0 20 20" fill="currentColor" width="20"><path d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z""")/>></svg>
+            ডাউনলোড করুন
+        </a>
+    </div>
+
+    <!-- JavaScript ফাইল লিঙ্ক -->
+    <script src="qr.js"></script>
+</body>
+</html>
